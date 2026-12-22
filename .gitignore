@@ -1,0 +1,8 @@
+data/matches/
+data/*stats*.csv
+output/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
